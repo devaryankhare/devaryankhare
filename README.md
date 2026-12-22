@@ -9,6 +9,42 @@
   </a>
 </p>
 
+<!-- ABOUT ME & SOCIAL LINKS -->
+
+<div align="left">
+
+ 
+
+  <p>
+    <h3>
+     B.Tech in Computer Science & Engineering<br>
+    Indian Institute of Information Technology, Bhopal<br>
+    Batch of 2028
+    </h3>
+  </p>
+
+  <p>
+     Smart India Hackathon 2025 Winner
+    
+  </p>
+<div align="center">
+  <a href="https://devaryankhare-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-123B65?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/dev-aryan-khare-6a7868306/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/devaryankhare">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+</div>
+
+</div>
+
+<hr>
+
 <!-- TECH STACK -->
 
 <h2>Tech Stack</h2>
